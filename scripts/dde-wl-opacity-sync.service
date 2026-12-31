@@ -1,0 +1,12 @@
+[Unit]
+Description=Sync Treeland window opacity setting for LD_PRELOAD alpha modifier shim
+After=dbus.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/dde-wl-opacity-sync
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target
